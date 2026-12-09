@@ -33,6 +33,7 @@
 | [VseGPT](https://vsegpt.ru) | Да, оплата российскими способами | Частично — пробный баланс, далее pay-per-token | 120+ моделей (GPT-5, Claude Opus, Gemini, FLUX, Kling, Veo, Sora): веб-чат и OpenAI-совместимый API для разработчиков, от 199 ₽/мес |
 | [ChadGPT](https://chadgpt.ru) | Да, оплата через Т-Банк | Да — пробный доступ при регистрации | «Одна подписка вместо десятка»: ChatGPT, Claude, Grok, DeepSeek, Gemini плюс Midjourney, Sora, Runway, Kling, Suno. Приложения iOS/Android и Telegram-бот |
 | [GoGPT](https://gogpt.ru) | Да, без VPN и номера телефона | Да — до 10 запросов в день на базовых моделях | ChatGPT, Claude, DeepSeek, Grok, Midjourney, Veo, Sora, Suno. Веб, Telegram-бот и API, тарифы от 699 ₽/мес |
+| [Norma (NormaHub)](https://normahub.cc) | Да, без VPN, пополнение в рублях | Нет — pay-as-you-go за токены (без подписки) | OpenAI- и Anthropic-совместимый API-шлюз к 30 моделям (GPT-6.2, Claude Opus 5.5, Gemini 4, Grok 4.7, DeepSeek, GLM-5.4, Kimi K3.1 Pro, MiniMax M4, Qwen 3.8, GPT Image 2.6, Grok Imagine). Лимиты расходов по ключам, OAuth 2.0 + PKCE для Cursor, Cline, Claude Code и n8n |
 
 ## Чат-боты и тексты
 
