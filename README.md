@@ -49,6 +49,7 @@
 | [Claude](https://claude.ai) | Только VPN — с мая 2026 блокировки по IP усилены | Да — при наличии доступа | Сильнейшие модели для текста, кода и длинных документов; артефакты и проекты |
 | [Google Gemini](https://gemini.google.com) | Только VPN — в 2026 не открывается даже через простые VPN, нужны чистые IP | Да — базовые модели, Advanced по подписке | Флагман Google: мультимодальность, огромный контекст, интеграция с сервисами Google |
 | [Microsoft Copilot](https://copilot.microsoft.com) | Только VPN или DNS-обход, подписки из РФ не продаются с 2022 | Да — при наличии доступа | ИИ Microsoft на моделях OpenAI, встроен в Windows 11, Edge и Office |
+| [Искра](https://bedcarto-wq.github.io/iskra-gigachat-bot/?utm_source=awesome_neuroseti) | Да — через Telegram, без VPN и карты | Да — 10 000 токенов в неделю | Telegram-ассистент на GigaChat API: текст и фото (Pro и Max), контекст 30 сообщений, сжатие истории; Max — 250 000 токенов за 25 Stars на 7 дней. Доступ проверен 18.12.2026 |
 
 ## Генерация изображений
 
