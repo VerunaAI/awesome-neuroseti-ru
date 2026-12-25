@@ -34,6 +34,8 @@
 | [ChadGPT](https://chadgpt.ru) | Да, оплата через Т-Банк | Да — пробный доступ при регистрации | «Одна подписка вместо десятка»: ChatGPT, Claude, Grok, DeepSeek, Gemini плюс Midjourney, Sora, Runway, Kling, Suno. Приложения iOS/Android и Telegram-бот |
 | [GoGPT](https://gogpt.ru) | Да, без VPN и номера телефона | Да — до 10 запросов в день на базовых моделях | ChatGPT, Claude, DeepSeek, Grok, Midjourney, Veo, Sora, Suno. Веб, Telegram-бот и API, тарифы от 699 ₽/мес |
 
+| [9RouterX](https://9routerx.yanstd.dev) | Да (self-hosted локальный шлюз на Go) | Да — open-source (MIT), 248 бесплатных моделей | Локальный LLM-шлюз в одном бинарнике (`127.0.0.1:20128`) для Claude Code, Cursor и Codex: маршрутизация OpenAI/Anthropic/Gemini, failover и сжатие контекста ([GitHub](https://github.com/yanstd888/9routerx)) |
+
 ## Чат-боты и тексты
 
 | Сервис | Доступ из РФ | Бесплатно | Описание |
