@@ -33,6 +33,7 @@
 | [VseGPT](https://vsegpt.ru) | Да, оплата российскими способами | Частично — пробный баланс, далее pay-per-token | 120+ моделей (GPT-5, Claude Opus, Gemini, FLUX, Kling, Veo, Sora): веб-чат и OpenAI-совместимый API для разработчиков, от 199 ₽/мес |
 | [ChadGPT](https://chadgpt.ru) | Да, оплата через Т-Банк | Да — пробный доступ при регистрации | «Одна подписка вместо десятка»: ChatGPT, Claude, Grok, DeepSeek, Gemini плюс Midjourney, Sora, Runway, Kling, Suno. Приложения iOS/Android и Telegram-бот |
 | [GoGPT](https://gogpt.ru) | Да, без VPN и номера телефона | Да — до 10 запросов в день на базовых моделях | ChatGPT, Claude, DeepSeek, Grok, Midjourney, Veo, Sora, Suno. Веб, Telegram-бот и API, тарифы от 699 ₽/мес |
+| [Linnex AI Router](https://linnex.io/products/ai-router) | Да, оплата российской картой | Со своим ключом передача запросов стоит 0 ₽, работу модели оплачивают поставщику | Единый API для чата, изображений и эмбеддингов с выбором основной и запасных моделей |
 
 ## Чат-боты и тексты
 
